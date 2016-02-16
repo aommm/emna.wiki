@@ -38,6 +38,9 @@ Input: We should be able to read this format from HipSpec for ML
     * Library monad or smth? Howto insert etc otherwise? Not sure
     * `Theory -> Library`
 * Output (printing library)
+  * Print a given library (Pretty/xxx.hs?)
+  * When HipSpec is done, extend Library with its things
+* Only store _references_ to things in library (i.e. datatypes, functions and lemmas). Do we already do this, is it all a nice graph?
 * Change ProofSketch / proof format to better version
 * Revert `TIP.bnfc` and `Convert.hs`
   * Some changes need to be done to `Convert.hs` though, to account for the changes to Theory. Should name generation take place here?
