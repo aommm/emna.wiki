@@ -38,8 +38,13 @@ Input: We should be able to read this format from HipSpec for ML
     * Library monad or smth? Howto insert etc otherwise? Not sure
     * `Theory -> Library`
 * Output (printing library)
-  * Print a given library (Pretty/xxx.hs?)
-  * When HipSpec is done, extend Library with its things
+  * [x] Print a given library (Pretty/xxx.hs?)
+  * [ ] When HipSpec is done, extend Library with its things
+  * [ ] Find new names for a) UserAsserted lemmas and b) conjectured lemmas
+    * !!! Revelation: Don't use `a` as the map key, but always use a String! a name is always a string anyway~
+    * Some kind of monad? Check out Scope
+    * Remove hack from tip-haskell-frontend/src/Tip/Property.hs, we set name to Eta 1337
+    * Remove hack from tip-lib/src/Tip/Parser/Convert.hs, we set name to fake 1337
 * Only store _references_ to things in library (i.e. datatypes, functions and lemmas). Do we already do this, is it all a nice graph?
 * Change ProofSketch / proof format to better version
 * Revert `TIP.bnfc` and `Convert.hs`
