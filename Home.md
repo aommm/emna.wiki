@@ -40,8 +40,8 @@ Input: We should be able to read this format from HipSpec for ML
 * Output (printing library)
   * [x] Print a given library (Pretty/xxx.hs?)
   * [ ] When HipSpec is done, extend Library with its things
-  * [ ] Find new names for a) UserAsserted lemmas and b) conjectured lemmas
-    * !!! Revelation: Don't use `a` as the map key, but always use a String! a name is always a string anyway~
+  * [x] Find new names for a) UserAsserted lemmas and b) conjectured lemmas
+    * !!! Revelation: Don't use `a` as the map key for Lemmas
     * Some kind of monad? Check out Scope
     * Remove hack from tip-haskell-frontend/src/Tip/Property.hs, we set name to Eta 1337
     * Remove hack from tip-lib/src/Tip/Parser/Convert.hs, we set name to fake 1337
