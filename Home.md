@@ -49,6 +49,8 @@ Input: We should be able to read this format from HipSpec for ML
 * Think through what we store i.e. in the function bodies. Does the variable names there matter?
 * Equality checking: should normalise here? Or before addFunction is even invoked?
 * [ ] Check if lemmas already exist before adding new ones. Depends on equality checking of lemmas, though.
+  * [ ] Lemma translation etc
+  * [ ] Equality checking!?
 * Change ProofSketch / proof format to better version
 * Revert `TIP.bnfc` and `Convert.hs`
   * Some changes need to be done to `Convert.hs` though, to account for the changes to Theory. Should name generation take place here?
