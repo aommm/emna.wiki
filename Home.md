@@ -39,13 +39,16 @@ Input: We should be able to read this format from HipSpec for ML
     * `Theory -> Library`
 * Output (printing library)
   * [x] Print a given library (Pretty/xxx.hs?)
-  * [ ] When HipSpec is done, extend Library with its things
+  * [x] When HipSpec is done, extend Library with its things
   * [x] Find new names for a) UserAsserted lemmas and b) conjectured lemmas
     * !!! Revelation: Don't use `a` as the map key for Lemmas
     * Some kind of monad? Check out Scope
     * Remove hack from tip-haskell-frontend/src/Tip/Property.hs, we set name to Eta 1337
     * Remove hack from tip-lib/src/Tip/Parser/Convert.hs, we set name to fake 1337
 * Only store _references_ to things in library (i.e. datatypes, functions and lemmas). Do we already do this, is it all a nice graph?
+* Think through what we store i.e. in the function bodies. Does the variable names there matter?
+* Equality checking: should normalise here? Or before addFunction is even invoked?
+* [ ] Check if lemmas already exist before adding new ones. Depends on equality checking of lemmas, though.
 * Change ProofSketch / proof format to better version
 * Revert `TIP.bnfc` and `Convert.hs`
   * Some changes need to be done to `Convert.hs` though, to account for the changes to Theory. Should name generation take place here?
