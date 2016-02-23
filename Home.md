@@ -48,9 +48,10 @@ Input: We should be able to read this format from HipSpec for ML
 * Only store _references_ to things in library (i.e. datatypes, functions and lemmas). Do we already do this, is it all a nice graph?
 * Think through what we store i.e. in the function bodies. Does the variable names there matter?
 * Equality checking: should normalise here? Or before addFunction is even invoked?
-* [ ] Check if lemmas already exist before adding new ones. Depends on equality checking of lemmas, though.
-  * [ ] Lemma translation etc
-  * [ ] Equality checking!?
+* [x?] Check if lemmas already exist before adding new ones. Depends on equality checking of lemmas, though.
+  * [x] Lemma translation etc
+  * [x] Equality checking!?
+* [ ] Test - what happens if Reverse.hs -> Tree.hs? Is everything kept?
 * Change ProofSketch / proof format to better version
 * Revert `TIP.bnfc` and `Convert.hs`
   * Some changes need to be done to `Convert.hs` though, to account for the changes to Theory. Should name generation take place here?
