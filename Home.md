@@ -54,6 +54,8 @@ Input: We should be able to read this format from HipSpec for ML
 * [ ] Bugs
   * [ ] Same file multiple times, "function existed with different definition"
   * [ ] Same lemma multiple times in same proof, when is translateLemmaRefs run? Internal inconsistencies?
+    * Left >= right: alles gut, newly generated name is not in right
+    * Left < right: kaoz, newly generated name already exists in right yo!
 * [ ] Test - what happens if Reverse.hs -> Tree.hs? Is everything kept?
 * Change ProofSketch / proof format to better version
 * Revert `TIP.bnfc` and `Convert.hs`
