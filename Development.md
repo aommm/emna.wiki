@@ -1,3 +1,9 @@
+## Versions
+The following versions of various repos are needed:
+* QuickSpec#de1eddcbcb8df5e7c12149fd97dd7201e4862c91
+  * Change its cabal file dependency on jukebox to `jukebox == 0.1.4` before installing!
+
+
 ## Useful .bash_profile
 
 ```bash
