@@ -1,5 +1,11 @@
 Welcome to the emna wiki!
 
+# Running
+Howto generate knowledge:
+* Build theory
+* featureExtraction.hs
+* learn.py
+
 # What HipSpec can prove
 From tip-benchmarks. Very incomplete.
 Also check out [danr's results](http://www.cse.chalmers.se/~danr/hipspec/).
