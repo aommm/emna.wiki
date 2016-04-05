@@ -3,6 +3,8 @@ The following versions of various repos are needed:
 * QuickSpec#de1eddcbcb8df5e7c12149fd97dd7201e4862c91
   * Change its cabal file dependency on jukebox to `jukebox == 0.1.4` before installing!
 
+## Environment variables
+PostgreSQL variables: `HS_DB_NAME, HS_DB_HOST, HS_DB_USERNAME, HS_DB_PASSWORD`
 
 ## Useful .bash_profile
 
