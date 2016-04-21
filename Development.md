@@ -13,7 +13,7 @@ PostgreSQL variables: `HS_DB_NAME, HS_DB_HOST, HS_DB_USERNAME, HS_DB_PASSWORD`
 # build emna (also tip-tools)
 emnab() {
 pushd ~/;
-cabal install ./emna ./tip-tools/tip-spec ./tip-tools/tip-haskell-frontend ./tip-tools/tip-lib;
+cabal install ./emna ./tip-tools/tip-spec ./tip-tools/tip-haskell-frontend ./tip-tools/tip-lib ./quickspec;
 popd;
 }
 
